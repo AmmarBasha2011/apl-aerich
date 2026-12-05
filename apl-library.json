@@ -1,0 +1,20 @@
+{
+  "name": "aerich",
+  "package": "aerich",
+  "version": "1.0.0",
+  "title": "مكتبة aerich — مكتبة aerich للغة APL للغة APL",
+  "description": "مكتبة aerich للغة APL. كلمات عربية للغة APL تلف حزمة aerich.",
+  "entry": "aerich_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aerich"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aerich"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aerich"
+}
