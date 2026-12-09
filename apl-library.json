@@ -3,7 +3,7 @@
  "package": "aerich",
  "version": "1.0.0",
  "title": "مكتبة aerich للغة APL",
- "description": "مكتبة aerich للغة APL. كلمات عربية للغة APL تلف حزمة aerich.",
+ "description": "ترحيلات قواعد البيانات لمشروع Tortoise ORM بأسماء عربية: تهيئة السياق، وتوليد أوامر الترحيل وتطبيقها.",
  "entry": "aerich_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
